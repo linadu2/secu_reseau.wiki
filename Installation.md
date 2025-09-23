@@ -1,3 +1,4 @@
+
 # 📘 Guide d'installation et configuration de GNS3 sur Ubuntu
 
 ## 📋 Table des matières
@@ -132,7 +133,28 @@ Pour notre environnement de laboratoire, nous aurons besoin de :
 | **Switch**     | Cisco IOSvL2  | vios_l2-adventerprisek9-m.SSA.high_iron_20180619.qcow2 | Switch L2                 |
 | **Pare-feu**   | pfSense       | pfSense-CE-2.6.0-RELEASE-amd64.iso                     | Pare-feu open source      |
 
-> Toutes les images (Docker et Cisco) peuvent être retrouvées dans la VM donnée lors du premier cours
+### 📦 4.1.1 Récupération des images depuis la VM fournie
+
+> **Note importante** : Toutes les images nécessaires (Cisco et Docker) sont disponibles dans la VM VMware GNS3 fournie par le professeur lors du premier cours de sécurité des réseaux.
+
+#### Localisation des images Cisco
+
+Les images Cisco se trouvent dans la VM à l'emplacement suivant :
+```
+/home/[utilisateur]/GNS3/Images/
+├── IOS/       # Images pour les routeurs Cisco classiques (.image)
+└── QEMU/      # Images pour les appareils virtualisés (.qcow2, .vmdk)
+```
+
+#### Transfert des images vers votre machine
+
+Depuis la VM VMware, vous pouvez transférer les images de plusieurs façons :
+- **Dossier partagé VMware** : Configurer un shared folder entre la VM et l'hôte
+- **Clé USB** : Monter une clé USB dans la VM et copier les fichiers
+- **Réseau** : Utiliser SCP, SFTP ou un partage réseau
+- **VMware Tools** : Glisser-déposer si VMware Tools est installé
+
+Récupérez toutes les images dont vous aurez besoin depuis les dossiers `/home/[utilisateur]/GNS3/Images/IOS/` et `/home/[utilisateur]/GNS3/Images/QEMU/`.
 
 ### 4.2 Procédure d'installation d'une appliance
 
@@ -228,6 +250,44 @@ Onglet "Memories and disks":
 | **Ubuntu CLI** | Telnet          | Machine Linux basique       |
 | **Ubuntu GUI** | VNC             | Desktop Ubuntu              |
 
+### 📦 5.1.1 Export et import des images Docker
+
+#### Sur la VM source - Export de TOUTES les images
+
+1. **Connexion à la VM GNS3 et export complet**
+   ```bash
+   # Créer un dossier pour l'export
+   mkdir ~/docker-export
+   cd ~/docker-export
+   
+   # Exporter TOUTES les images Docker présentes dans un seul fichier
+   docker save -o all_images.tar $(docker images --format "table {{.Repository}}:{{.Tag}}" | grep -v REPOSITORY)
+   
+   # Compresser pour faciliter le transfert
+   gzip all_images.tar
+   ```
+
+2. **Transfert du fichier**
+   
+   Transférez le fichier `all_images.tar.gz` vers votre machine locale en utilisant la méthode de votre choix (dossier partagé VMware, clé USB, réseau, etc.)
+
+#### Sur votre machine locale - Import de toutes les images
+
+1. **Décompression et import**
+   ```bash
+   # Décompresser l'archive
+   gunzip all_images.tar.gz
+   
+   # Importer TOUTES les images d'un seul coup
+   docker load -i all_images.tar
+   ```
+
+2. **Vérification**
+   ```bash
+   # Vérifier que toutes les images sont bien importées
+   docker images
+   ```
+
 ### 5.2 Procédure d'ajout d'un conteneur Docker
 
 #### Étape 1 : Accès aux préférences
@@ -249,9 +309,9 @@ Onglet "Memories and disks":
 2. **Nom du conteneur**
    ```
    Exemples de noms :
-   - apache-webserver
-   - kali-attacker
-   - ubuntu-desktop
+   - Apache
+   - RED
+   - Ubuntu GUI
    ```
    - Entrez un nom descriptif
    - Cliquez sur **"Next >"**
