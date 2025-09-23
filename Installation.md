@@ -132,6 +132,8 @@ Pour notre environnement de laboratoire, nous aurons besoin de :
 | **Switch**     | Cisco IOSvL2  | vios_l2-adventerprisek9-m.SSA.high_iron_20180619.qcow2 | Switch L2                 |
 | **Pare-feu**   | pfSense       | pfSense-CE-2.6.0-RELEASE-amd64.iso                     | Pare-feu open source      |
 
+> Toutes les images (Docker et Cisco) peuvent être retrouvées dans la VM donnée lors du premier cours
+
 ### 4.2 Procédure d'installation d'une appliance
 
 #### Étape 1 : Ouverture du gestionnaire de templates
