@@ -91,7 +91,7 @@ Pour une meilleure expérience avec les consoles graphiques :
 
 ```bash
 # Installation de TigerVNC (pour les consoles VNC)
-sudo apt install tigervnc-viewer
+sudo apt install tigervnc-viewer tigervnc-standalone-server tigervnc-common
 
 # ...
 ```
