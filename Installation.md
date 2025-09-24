@@ -234,15 +234,15 @@ Onglet "Memories and disks":
 
 ### 5.1 Liste des conteneurs Docker nécessaires
 
-| Image          | Type de console | Utilisation                 |
-| -------------- | --------------- | --------------------------- |
-| **Apache**     | Telnet          | Serveur web                 |
-| **Juice Shop** | Telnet          | Application web vulnérable  |
-| **Kali Linux** | Telnet          | Tests de sécurité           |
-| **Nginx**      | Telnet          | Serveur web/proxy           |
-| **RED**        | VNC             | Machine attaquante avec GUI |
-| **Ubuntu CLI** | Telnet          | Machine Linux basique       |
-| **Ubuntu GUI** | VNC             | Desktop Ubuntu              |
+| Image          | Type de console | Utilisation                 |Image                        |console|
+| -------------- | --------------- | --------------------------- |-----------------------------|-------|
+| **Apache**     | Telnet          | Serveur web                 |ls/apache:latest             |telnet |
+| **Juice Shop** | Telnet          | Application web vulnérable  |bkimminich/juice-shop        |telnet |
+| **Kali Linux** | Telnet          | Tests de sécurité           |kalilinux/kali-rolling:latest|telnet |
+| **Nginx**      | Telnet          | Serveur web/proxy           |ls/nginx:latest              |telnet |
+| **RED**        | VNC             | Machine attaquante avec GUI |ls/red:latest                |vnc    |
+| **Ubuntu CLI** | Telnet          | Machine Linux basique       |ls/ubuntu:latest             |telnet |
+| **Ubuntu GUI** | VNC             | Desktop Ubuntu              |ls/gns3web:latest            |vnc    |
 
 ### 📦 5.1.1 Export et import des images Docker
 
