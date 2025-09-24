@@ -5,7 +5,7 @@
 
 1. [Installation de GNS3](#1-installation-de-gns3)
 2. [Installation de Docker CE](#2-installation-de-docker-ce)
-3. [Configuration des permissions](#3-configuration-des-permissions)
+3. [Installation des consoles additionnelles](#3-Installation-des-consoles-additionnelles)
 4. [Installation des appliances réseau](#4-installation-des-appliances-réseau)
 5. [Configuration des images Docker](#5-configuration-des-images-docker)
 
@@ -39,7 +39,7 @@ sudo snap install dynamips
 
 ---
 
-## 2. Installation de Docker CE
+## 2. Installation de Docker CE (aller voir en ligne)
 
 ### 2.1 Nettoyage des anciennes versions
 
@@ -84,23 +84,8 @@ sudo apt install docker-ce
 
 ---
 
-## 3. Configuration des permissions
 
-### 3.1 Ajout de l'utilisateur aux groupes nécessaires
-
-Pour utiliser GNS3 sans privilèges root, ajoutez votre utilisateur aux groupes appropriés :
-
-```bash
-# Ajouter l'utilisateur courant aux groupes nécessaires
-sudo usermod -aG ubridge,libvirt,kvm,wireshark,docker $(whoami)
-
-# Afficher les groupes de l'utilisateur pour vérification
-groups $(whoami)
-```
-
-⚠️ **Important** : Déconnectez-vous et reconnectez-vous pour que les changements prennent effet.
-
-### 3.2 Installation des consoles additionnelles (optionnel)
+### 3 Installation des consoles additionnelles
 
 Pour une meilleure expérience avec les consoles graphiques :
 
@@ -227,6 +212,9 @@ Onglet "Memories and disks":
 3. Cliquez sur **"Apply"** puis **"OK"**
 
 <img width="936" height="668" alt="image" src="https://github.com/user-attachments/assets/abf8dbff-6a0f-4ae0-90c3-640a133a83ff" />
+
+#### Pour le `CSW C3725`
+`Edit` > `Preferences` > `Dynamips` > `IOS routers` > `New` > Select the image : `c3725-adventerprisek9-mz.124-15.T14.image` > Click on `This is an EtherSwitch router` and set name to `CSW C3725` > let all by default and install
 
 ---
 
