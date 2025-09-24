@@ -234,15 +234,15 @@ Onglet "Memories and disks":
 
 ### 5.1 Liste des conteneurs Docker nécessaires
 
-| Image          | Type de console | Utilisation                 |Image                        |console|
-| -------------- | --------------- | --------------------------- |-----------------------------|-------|
-| **Apache**     | Telnet          | Serveur web                 |ls/apache:latest             |telnet |
-| **Juice Shop** | Telnet          | Application web vulnérable  |bkimminich/juice-shop        |telnet |
-| **Kali Linux** | Telnet          | Tests de sécurité           |kalilinux/kali-rolling:latest|telnet |
-| **Nginx**      | Telnet          | Serveur web/proxy           |ls/nginx:latest              |telnet |
-| **RED**        | VNC             | Machine attaquante avec GUI |ls/red:latest                |vnc    |
-| **Ubuntu CLI** | Telnet          | Machine Linux basique       |ls/ubuntu:latest             |telnet |
-| **Ubuntu GUI** | VNC             | Desktop Ubuntu              |ls/gns3web:latest            |vnc    |
+| Nom            | Type de console | Utilisation                 |Image                        |Symbole                                  |
+| -------------- | --------------- | --------------------------- |-----------------------------|-----------------------------------------|
+| **Apache**     | Telnet          | Serveur web                 |ls/apache:latest             |:/symbols/affinity/square/gray/server.svg|
+| **Juice Shop** | Telnet          | Application web vulnérable  |bkimminich/juice-shop        |:/symbols/affinity/square/gray/bug.svg   |
+| **Kali Linux** | Telnet          | Tests de sécurité           |kalilinux/kali-rolling:latest|:/symbols/affinity/square/gray/scull.svg |
+| **Nginx**      | Telnet          | Serveur web/proxy           |ls/nginx:latest              |:/symbols/affinity/square/gray/server.svg|
+| **RED**        | VNC             | Machine attaquante avec GUI |ls/red:latest                |:/symbols/affinity/square/gray/scull.svg |
+| **Ubuntu CLI** | Telnet          | Machine Linux basique       |ls/ubuntu:latest             |:/symbols/affinity/square/gray/xml.svg   |
+| **Ubuntu GUI** | VNC             | Desktop Ubuntu              |ls/gns3web:latest            |:/symbols/affinity/square/gray/user.svg  |
 
 ### 📦 5.1.1 Export et import des images Docker
 
