@@ -212,9 +212,25 @@ Onglet "Memories and disks":
 3. Cliquez sur **"Apply"** puis **"OK"**
 
 <img width="936" height="668" alt="image" src="https://github.com/user-attachments/assets/abf8dbff-6a0f-4ae0-90c3-640a133a83ff" />
+  
+symbole: `:/symbols/affinity/circle/blue/router.svg`
 
 #### Pour le `CSW C3725`
 `Edit` > `Preferences` > `Dynamips` > `IOS routers` > `New` > Select the image : `c3725-adventerprisek9-mz.124-15.T14.image` > Click on `This is an EtherSwitch router` and set name to `CSW C3725` > let all by default and install
+  
+symbole: `:/symbols/affinity/square/blue/interconnect.svg`
+
+#### Pour le IOSv 15.6(2)T
+    
+`New template` > from server > `Cisco IOSv` > `local computer` > select qemu binary > select `IOSv version 15.6(2)T, Télécharger le fichier `IOSv_startup_config.img` et import l'autre
+  
+Symbole: `:/symbols/affinity/circle/red/router.svg`
+
+#### Pour le IOSvL2 15.2.1
+  
+`New template` > from server > `Cisco IOSvL2` > `local computer` > select qemu binary > select `IOSvL version 15.2.1`, import le fichier
+  
+symbole: `:/symbols/affinity/square/red/switch.svg`
 
 ---
 
