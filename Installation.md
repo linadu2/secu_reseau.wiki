@@ -30,17 +30,11 @@ sudo apt install gns3-gui gns3-server
 
 ### 1.2 Support des images Cisco IOU
 
-Pour utiliser les images Cisco IOU (IO Unified), installez les dépendances 32-bit :
+Pour utiliser les images Cisco IOU (IO Unified), installez dynamips :
 
 ```bash
-# Ajouter l'architecture 32-bit
-sudo dpkg --add-architecture i386
+sudo snap install dynamips
 
-# Mettre à jour les paquets
-sudo apt update
-
-# Installer le support IOU
-sudo apt install gns3-iou
 ```
 
 ---
