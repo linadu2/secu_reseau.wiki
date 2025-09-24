@@ -241,7 +241,7 @@ Onglet "Memories and disks":
 | **Kali Linux** | Telnet          | Tests de sécurité           |kalilinux/kali-rolling:latest|:/symbols/affinity/square/gray/scull.svg |
 | **Nginx**      | Telnet          | Serveur web/proxy           |ls/nginx:latest              |:/symbols/affinity/square/gray/server.svg|
 | **RED**        | VNC             | Machine attaquante avec GUI |ls/red:latest                |:/symbols/affinity/square/gray/scull.svg |
-| **Ubuntu CLI** | Telnet          | Machine Linux basique       |ls/ubuntu:latest             |:/symbols/affinity/square/gray/xml.svg   |
+| **Ubuntu CLI** | Telnet          | Machine Linux basique       |ls/ubuntu_cl:latest          |:/symbols/affinity/square/gray/xml.svg   |
 | **Ubuntu GUI** | VNC             | Desktop Ubuntu              |ls/gns3web:latest            |:/symbols/affinity/square/gray/user.svg  |
 
 ### 📦 5.1.1 Export et import des images Docker
