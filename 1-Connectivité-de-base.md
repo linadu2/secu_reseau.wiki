@@ -47,30 +47,11 @@ conf t
 hostname SW-01
 ip domain-name formation.lab
 
-int g0/1
- switchport mode access
- switchport access vlan 1
- no shut
- exit
-
-int g0/2
- switchport mode access
- switchport access vlan 1
- no shut
- exit
-
-int g3/3
- switchport mode access
- switchport access vlan 1
- no shut
- exit
 
 int vlan 1
  ip address 10.1.0.241 255.255.255.0
  no shut
  exit
-
-ip route 0.0.0.0 0.0.0.0 10.1.0.254
 
 end
 write memory
