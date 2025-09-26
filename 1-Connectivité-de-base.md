@@ -53,6 +53,8 @@ conf t
 hostname SW-01
 ip domain-name formation.lab
 
+no ip routing -> si vous utilisez un switch L3 /!\
+
 int vlan 1
  ip address 10.1.0.241 255.255.255.0
  no shut
