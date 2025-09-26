@@ -97,10 +97,10 @@ iface eth0 inet dhcp
      ```shell
      ip addr show eth0
      ```
-7. Lancer tcpdump sur IT-01, en vérifiant bien l’IP cible obtenue :
+7. Lancer tcpdump sur RED, en vérifiant bien l’IP cible obtenue :
    - Exécuter :  
      ```shell
-     tcpdump -i eth0
+     tcpdump -i eth0 -n host <ip de IT-01> -v
      ```
 
 ***
