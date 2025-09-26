@@ -17,23 +17,29 @@ conf t
 hostname RT-01
 ip domain-name formation.lab
 
-int f0/0
- ip add 10.1.0.254 255.255.255.0
- ip nat inside
- no shut
+line console 0
+ logging synchronous
  exit
 
 int f0/1
+ description WAN
  ip add dhcp
  ip nat outside
  no shut
  exit
 
-ip access-list standard nat_acl
+int f0/0
+ description LAN
+ ip add 10.1.0.254 255.255.255.0
+ ip nat inside
+ no shut
+ exit
+
+ip access-list standard ACL_NAT
  permit 10.1.0.0 0.0.0.255
  exit
 
-ip nat inside source list nat_acl interface f0/1 overload
+ip nat inside source list ACL_NAT interface f0/1 overload
 
 end
 write memory
@@ -47,11 +53,12 @@ conf t
 hostname SW-01
 ip domain-name formation.lab
 
-
 int vlan 1
  ip address 10.1.0.241 255.255.255.0
  no shut
  exit
+
+ip default-geteway 10.1.0.254
 
 end
 write memory
