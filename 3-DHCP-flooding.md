@@ -84,7 +84,7 @@ iface eth0 inet dhcp
      ```shell
      yersinia -I
      ```
-   - Sélectionner DHCP avec `F2` puis lancer l'attaque avec `X` et l'arretr avec `X` apres quelque seconde
+   - Sélectionner DHCP avec `F2` puis lancer l'attaque avec `X` et l'arretr avec `Q` apres quelque seconde
 3. Vérifier que toutes les adresses du pool de RT-01 ont été attribuées :
    - Sur RT-01 :  
      ```shell
