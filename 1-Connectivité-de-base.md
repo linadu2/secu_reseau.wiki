@@ -72,7 +72,7 @@ iface eth0 inet static
     address 10.1.0.1
     netmask 255.255.255.0
     gateway 10.1.0.254
-    up echo nameserver 8.8.8.8 >> /etc/resolv.conf
+    up echo nameserver 1.1.1.1 >> /etc/resolv.conf
 ```
 
 **📌 RED-01 (Machine Attaquante)**
@@ -83,7 +83,7 @@ iface eth0 inet static
     address 10.1.0.100
     netmask 255.255.255.0
     gateway 10.1.0.254
-    up echo nameserver 8.8.8.8 >> /etc/resolv.conf
+    up echo nameserver 1.1.1.1 >> /etc/resolv.conf
 ```
 
 ---
