@@ -53,6 +53,11 @@ conf t
 hostname SW-01
 ip domain-name formation.lab
 
+line console 0
+ logging synchronous
+ exit
+
+
 no ip routing -> si vous utilisez un switch L3 /!\
 
 int vlan 1
