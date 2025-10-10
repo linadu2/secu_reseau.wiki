@@ -12,10 +12,11 @@ exit
 exit
 write memory
 
-
-
 ip arp inspection vlan 1
 interface G3/3
 ip arp inspection trust
 exit
+
+exit
+write memory
 ```
