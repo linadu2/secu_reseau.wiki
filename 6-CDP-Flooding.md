@@ -17,8 +17,10 @@ Le protocole CDP est activé par défaut sur tous les ports d'un switch Cisco. I
 `2.  Lancement de l'attaque : yersinia -G(interface graphique) est lancé sur RED-01 avec l'option "flooding CDP table".`
     
 `3.  Impact observé :`
-        `* La sortie de show cdp neighbors est inondée de milliers de faux voisins.`
-        `* La commande show processes cpu history montre une utilisation du CPU proche de 100%, rendant le switch lent et instable.`
+
+        `La sortie de show cdp neighbors est inondée de milliers de faux voisins.`
+
+        `La commande show processes cpu history montre une utilisation du CPU proche de 100%, rendant le switch lent et instable.`
 
 **Configuration de la protection :** 
 
