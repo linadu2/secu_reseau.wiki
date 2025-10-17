@@ -1,5 +1,3 @@
-# Attaque DoS par saturation de la table CDP
-
 ## Objectif
 Démontrer une attaque par Déni de Service (DoS) en saturant la table de voisins CDP d'un switch.
 
