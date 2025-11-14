@@ -65,7 +65,7 @@ int vlan 1
  no shut
  exit
 
-ip default-geteway 10.1.0.254
+ip default-gateway 10.1.0.254
 
 end
 write memory
