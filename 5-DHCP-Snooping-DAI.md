@@ -16,7 +16,7 @@ interface G3/3
   exit
 
 arp access-list VL1-MAC-ALLOWED
-  permit ip host 10.10.1.100 mac host 02a8.7775.e023 # à changer par votre MAC dans ce format
+  permit ip host 10.1.0.100 mac host 02a8.7775.e023 # à changer par votre MAC dans ce format
   exit
 ip arp inspection filter VL1-MAC-ALLOWED vlan 1
 
